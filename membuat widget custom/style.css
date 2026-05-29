@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Latar belakang bertema teknologi */
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.widget-card {
+    width: 350px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.title { color: #333; margin-bottom: 20px; }
+
+.menu { display: flex; justify-content: space-around; margin-bottom: 25px; }
+
+.tab-btn {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    background: #e0e0e0;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.tab-btn.active { background: #2c5364; color: white; }
+
+.content { display: none; }
+.content.active { display: block; }
+
+.icon { font-size: 3rem; margin-bottom: 10px; }
+
+.display-box {
+    padding: 20px;
+    background: #f4f4f4;
+    border-radius: 15px;
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    font-size: 2rem;
+    color: #2c5364;
+    border: 2px solid #ddd;
+}
+
+textarea { width: 100%; height: 80px; border: none; background: transparent; resize: none; outline: none; }

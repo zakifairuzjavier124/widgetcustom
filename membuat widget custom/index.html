@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Tech Widget</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="widget-card">
+        <h2 class="title">Pilih Widget</h2>
+        
+        <div class="menu">
+            <button class="tab-btn active" onclick="showContent('jam')">Jam</button>
+            <button class="tab-btn" onclick="showContent('cuaca')">Cuaca</button>
+            <button class="tab-btn" onclick="showContent('catatan')">Catatan</button>
+        </div>
+
+        <div id="jam" class="content active">
+            <div class="icon">🕒</div>
+            <div id="clock" class="display-box">00.00.00</div>
+        </div>
+
+        <div id="cuaca" class="content">
+            <div class="icon">☀️</div>
+            <div class="display-box">28°C - Cerah</div>
+        </div>
+
+        <div id="catatan" class="content">
+            <div class="icon">📝</div>
+            <textarea class="display-box" placeholder="Tulis sesuatu di sini..."></textarea>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
